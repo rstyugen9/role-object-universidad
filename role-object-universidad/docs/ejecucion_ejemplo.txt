@@ -1,0 +1,22 @@
+=== Escenario 1: una misma persona con varios roles ===
+Ana -> roles activos: [Estudiante, Tutor]
+Carlos -> roles activos: [Docente, Estudiante]
+Marta -> roles activos: [Docente]
+Luis -> roles activos: [Estudiante]
+
+=== Escenario 2: cada rol ejecuta su propia operación ===
+   Ana (matrícula A2026-01) se inscribió en "Patrones de diseño"
+   Tutor Ana asesoró a Luis (tutorados atendidos: 1)
+   Docente Carlos (Sistemas) calificó a Luis con 9.0 en "Patrones de diseño"
+   Carlos (matrícula M2026-07) se inscribió en "Seminario de tesis"
+
+=== Escenario 3: rol ausente (manejo explícito) ===
+   Marta no tiene el rol de estudiante: no se puede inscribir.
+   Calificación rechazada: Marta no tiene el rol de estudiante
+   Luis no tiene el rol de tutor: no puede asesorar.
+
+=== Escenario 4: agregar y quitar roles sin crear subclases ===
+Luis -> roles activos: [Estudiante, Tutor]
+   Tutor Luis asesoró a Ana (tutorados atendidos: 1)
+Ana -> roles activos: [Estudiante]
+   Ana no tiene el rol de tutor: no puede asesorar.
